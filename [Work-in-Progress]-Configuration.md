@@ -7,7 +7,7 @@
 
 <details>
 
-<summary>More</summary>
+<summary>See more</summary>
 
 ![callbacks-markup](https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/40c2ec77-da8c-4231-b42a-f50c078ba7c5)
 
