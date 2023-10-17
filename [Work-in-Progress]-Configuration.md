@@ -1,6 +1,17 @@
 # options
 
+```
+export KITTY_SCROLLBACK_NVIM_ALIAS=""  # add the absolute path to python/kitty_scrollback_nvim.py
+```
+
 ## callbacks
+
+| Options                                                          | Type                                                                             | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| :--------------------------------------------------------------- | :------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| callbacks                                                        | `KsbCallbacks?`                                                                  | fire and forget callback functions                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| callbacks.after_setup                                            | `fun(kitty_data: KsbKittyData, opts: KsbOpts)?`                                  | callback executed after initializing kitty-scrollback.nvim                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| callbacks.after_launch                                           | `fun(kitty_data: KsbKittyData, opts: KsbOpts)?`                                  | callback executed after launch started to process the scrollback buffer                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| callbacks.after_ready                                            | `fun(kitty_data: KsbKittyData, opts: KsbOpts)?`                                  | callback executed after scrollback buffer is loaded and cursor is positioned                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
 <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#callbacks">
   <img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/62cba49d-0d1d-4795-b7bd-78cf1dda6141" alt="callbacks">
@@ -13,8 +24,17 @@
 
 ![callbacks-markup](https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/40c2ec77-da8c-4231-b42a-f50c078ba7c5)
 
+
+```sh
+kitty @ kitten $KITTY_SCROLLBACK_NVIM_ALIAS --config ksb_example_callbacks
+```
+
 ### ksb_example_callbacks
 ```lua
+    --- Example configuration invoking callbacks with delays and prints timestamps
+    --- Includes after_setup, after_launch, and after_ready callback functions
+    --- and prints kitty_data and options that are passed to after_ready function
+    --- This example is not practical and only for demonstration purposes
     function()
       local msg = {}
       return {
