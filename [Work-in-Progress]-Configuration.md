@@ -1,6 +1,6 @@
 ## ksb_example_callbacks
 
-<a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Demo#callbacks">
+<a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#callbacks">
   <img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/62cba49d-0d1d-4795-b7bd-78cf1dda6141" alt="callbacks">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
