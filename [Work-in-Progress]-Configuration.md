@@ -1,4 +1,6 @@
-## ksb_example_callbacks
+# options
+
+## callbacks
 
 <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#callbacks">
   <img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/62cba49d-0d1d-4795-b7bd-78cf1dda6141" alt="callbacks">
@@ -11,8 +13,7 @@
 
 ![callbacks-markup](https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/40c2ec77-da8c-4231-b42a-f50c078ba7c5)
 
-- [example.lua#L5](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L5)
-
+### ksb_example_callbacks
 ```lua
     function()
       local msg = {}
