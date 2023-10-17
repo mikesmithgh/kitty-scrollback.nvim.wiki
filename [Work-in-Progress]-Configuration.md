@@ -8,8 +8,6 @@
 
 ![callbacks-markup](https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/40c2ec77-da8c-4231-b42a-f50c078ba7c5)
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/24417241-4ad8-484d-a2d9-f0427c25b8a7
-
 - [example.lua#L5](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L5)
 
 ```lua
