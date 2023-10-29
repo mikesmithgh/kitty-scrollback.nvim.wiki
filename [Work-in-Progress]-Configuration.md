@@ -1,87 +1,208 @@
-# options
+# Work in progress
 
-```
-export KITTY_SCROLLBACK_NVIM_ALIAS=""  # add the absolute path to python/kitty_scrollback_nvim.py
-```
+> [!WARNING]\
+> I am currently working on adding configuration details and demos. This page is incomplete and will have changes.
 
-## callbacks
-
-| Options                                                          | Type                                                                             | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| :--------------------------------------------------------------- | :------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| callbacks                                                        | `KsbCallbacks?`                                                                  | fire and forget callback functions                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| callbacks.after_setup                                            | `fun(kitty_data: KsbKittyData, opts: KsbOpts)?`                                  | callback executed after initializing kitty-scrollback.nvim                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| callbacks.after_launch                                           | `fun(kitty_data: KsbKittyData, opts: KsbOpts)?`                                  | callback executed after launch started to process the scrollback buffer                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| callbacks.after_ready                                            | `fun(kitty_data: KsbKittyData, opts: KsbOpts)?`                                  | callback executed after scrollback buffer is loaded and cursor is positioned                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-
-<a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#callbacks">
-  <img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/62cba49d-0d1d-4795-b7bd-78cf1dda6141" alt="callbacks">
+## kitty-scrollback-screencapture-1
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-1.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
   <div align="center"><sup>(click for video)<sup></div>
-</a>
+<!-- </a> -->
 
-<details>
+## kitty-scrollback-screencapture-2
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-2.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
 
-<summary>See more</summary>
+## kitty-scrollback-screencapture-3
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-3.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
 
-![callbacks-markup](https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/40c2ec77-da8c-4231-b42a-f50c078ba7c5)
+## kitty-scrollback-screencapture-4
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-4.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
 
+## kitty-scrollback-screencapture-5
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-5.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
 
-```sh
-kitty @ kitten $KITTY_SCROLLBACK_NVIM_ALIAS --config ksb_example_callbacks
-```
+## kitty-scrollback-screencapture-6
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-6.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
 
-### ksb_example_callbacks
-```lua
-    --- Example configuration invoking callbacks with delays and prints timestamps
-    --- Includes after_setup, after_launch, and after_ready callback functions
-    --- and prints kitty_data and options that are passed to after_ready function
-    --- This example is not practical and only for demonstration purposes
-    function()
-      local msg = {}
-      return {
-        callbacks = {
-          after_setup = function()
-            vim.defer_fn(function()
-              table.insert(
-                msg,
-                '# kitty-scrollback after_setup callback triggered @ ' .. vim.fn.strftime('%c')
-              )
-            end, 1000)
-          end,
-          after_launch = function()
-            vim.defer_fn(function()
-              table.insert(
-                msg,
-                '# kitty-scrollback after_launch callback triggered @ ' .. vim.fn.strftime('%c')
-              )
-            end, 2000)
-          end,
-          after_ready = function(kitty_data, opts)
-            vim.defer_fn(function()
-              table.insert(
-                msg,
-                '# kitty-scrollback after_ready callback triggered @ ' .. vim.fn.strftime('%c')
-              )
-              table.insert(msg, '# kitty_data:')
-              table.insert(msg, '# ' .. vim.fn.json_encode(kitty_data))
-              table.insert(msg, '# opts:')
-              table.insert(msg, '# ' .. vim.fn.json_encode(vim.inspect(opts)))
-              local curbuf = vim.api.nvim_get_current_buf()
-              vim.cmd.startinsert()
-              vim.fn.timer_start(250, function(t) ---@diagnostic disable-line: redundant-parameter
-                if curbuf ~= vim.api.nvim_get_current_buf() then
-                  vim.fn.timer_stop(t)
-                  vim.api.nvim_buf_set_lines(0, 0, -1, false, msg)
-                  vim.cmd.stopinsert()
-                end
-              end, {
-                ['repeat'] = 12,
-              })
-            end, 3000)
-          end,
-        },
-      }
-    end
-```
+## kitty-scrollback-screencapture-7
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-7.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
 
-</details>
+## kitty-scrollback-screencapture-8
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-8.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
 
+## kitty-scrollback-screencapture-9
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-9.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-10
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-10.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-11
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-11.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-12
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-12.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-13
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-13.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-14
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-14.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-15
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-15.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-16
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-16.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-17
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-17.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-18
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-18.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-19
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-19.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-20
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-20.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-21
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-21.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-22
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-22.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-23
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-23.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-24
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-24.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-25
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-25.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-26
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-26.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-27
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-27.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-28
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-28.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-29
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-29.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-30
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-30.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-31
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-31.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-32
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-32.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-33
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-33.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
+
+## kitty-scrollback-screencapture-34
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty-scrollback-screencapture-34.gif">
+<!-- <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos"> -->
+  <div align="center"><sup>(click for video)<sup></div>
+<!-- </a> -->
