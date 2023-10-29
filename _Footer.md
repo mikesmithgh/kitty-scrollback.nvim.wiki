@@ -1,1 +1,1 @@
-custom footer here
+😽 Open your Kitty scrollback buffer with Neovim. Ameowzing!
