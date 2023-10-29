@@ -4,7 +4,7 @@
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
-## kitty_scrollback_nvim_plain
+## ksb_example_get_text_all_plain
 <img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_2_kitty_scrollback_nvim_plain.gif">
 <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#kitty_scrollback_nvim_plain">
   <div align="center"><sup>(click for video)<sup></div>
