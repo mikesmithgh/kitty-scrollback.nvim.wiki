@@ -1,11 +1,11 @@
-## kitty_scrollback_nvim
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_1_kitty_scrollback_nvim.gif">
-<a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#kitty_scrollback_nvim">
+## ksb_builtin_get_text_all
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_01_ksb_builtin_get_text_all.gif">
+<a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#ksb_builtin_get_text_all">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 ## ksb_example_get_text_all_plain
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_2_ksb_example_get_text_all_plain.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_02_ksb_example_get_text_all_plain.gif">
 <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#ksb_example_get_text_all_plain">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
@@ -23,13 +23,25 @@ function()
 end
 ```
 ## ksb_builtin_last_cmd_output
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_3_ksb_builtin_last_cmd_output.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_03_ksb_builtin_last_cmd_output.gif">
 <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#ksb_builtin_last_cmd_output">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
+### Configuration
+- Source: [builtin.lua#L5](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L5)
+```lua
+function()
+  return {
+    kitty_get_text = {
+      extent = 'last_cmd_output',
+      ansi = true,
+    },
+  }
+end
+```
 ## ksb_example_get_text_last_cmd_output_plain
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_4_ksb_example_get_text_last_cmd_output_plain.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_04_ksb_example_get_text_last_cmd_output_plain.gif">
 <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#ksb_example_get_text_last_cmd_output_plain">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
@@ -47,19 +59,31 @@ function()
 end
 ```
 ## ksb_builtin_last_visited_cmd_output
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_5_ksb_builtin_last_visited_cmd_output.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_05_ksb_builtin_last_visited_cmd_output.gif">
 <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#ksb_builtin_last_visited_cmd_output">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
+### Configuration
+- Source: [builtin.lua#L13](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L13)
+```lua
+function()
+  return {
+    kitty_get_text = {
+      extent = 'last_visited_cmd_output',
+      ansi = true,
+    },
+  }
+end
+```
 ## ksb_example_last_visited_cmd_output_plain
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_6_ksb_example_last_visited_cmd_output_plain.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_06_ksb_example_last_visited_cmd_output_plain.gif">
 <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#ksb_example_last_visited_cmd_output_plain">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 ## ksb_example_callbacks
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_7_ksb_example_callbacks.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_07_ksb_example_callbacks.gif">
 <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#ksb_example_callbacks">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
@@ -107,7 +131,7 @@ function()
 end
 ```
 ## ksb_example_status_win_autoclose
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_8_ksb_example_status_win_autoclose.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_08_ksb_example_status_win_autoclose.gif">
 <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#ksb_example_status_win_autoclose">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
@@ -124,7 +148,7 @@ function()
 end
 ```
 ## ksb_example_status_win_show_timer
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_9_ksb_example_status_win_show_timer.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_09_ksb_example_status_win_show_timer.gif">
 <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#ksb_example_status_win_show_timer">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
@@ -649,3 +673,19 @@ end
 <a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#ksb_example_nvim_args_cellular_automation">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
+
+## ksb_builtin_checkhealth
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_36_ksb_builtin_checkhealth.gif">
+<a href="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/Videos#ksb_builtin_checkhealth">
+  <div align="center"><sup>(click for video)<sup></div>
+</a>
+
+### Configuration
+- Source: [builtin.lua#L21](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L21)
+```lua
+function()
+  return {
+    checkhealth = true,
+  }
+end
+```
