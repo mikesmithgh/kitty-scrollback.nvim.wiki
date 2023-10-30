@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# example:
+# ls -1 *.mov | xargs -I {} ./mov_to_gif.sh {}
+
 set -e
 
 mov_filename_with_ext="$1"
