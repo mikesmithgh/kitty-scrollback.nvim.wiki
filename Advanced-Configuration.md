@@ -4,6 +4,19 @@
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
+**Configuration**
+
+- Source: [builtin.lua#L5](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L5)
+```lua
+function()
+  return {
+    kitty_get_text = {
+      extent = 'all',
+      ansi = true,
+    },
+  }
+end
+```
 
 ---
 
@@ -37,7 +50,7 @@ end
 
 **Configuration**
 
-- Source: [builtin.lua#L5](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L5)
+- Source: [builtin.lua#L13](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L13)
 ```lua
 function()
   return {
@@ -81,7 +94,7 @@ end
 
 **Configuration**
 
-- Source: [builtin.lua#L13](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L13)
+- Source: [builtin.lua#L21](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L21)
 ```lua
 function()
   return {
@@ -817,7 +830,7 @@ end
 
 **Configuration**
 
-- Source: [builtin.lua#L21](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L21)
+- Source: [builtin.lua#L29](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L29)
 ```lua
 function()
   return {
