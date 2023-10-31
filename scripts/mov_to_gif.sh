@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # example:
-# ls -1 *.mov | xargs -I {} ./mov_to_gif.sh {}
+# ls -1 *.mov | xargs -I {} ../scripts/mov_to_gif.sh {}
 
 set -e
 
