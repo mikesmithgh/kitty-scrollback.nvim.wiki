@@ -1,3 +1,6 @@
+>[!WARNING]\
+> wiki is a work in progess
+
 ## ksb_builtin_get_text_all
 <img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_01_ksb_builtin_get_text_all.gif">
 <a href="ksb_builtin_get_text_all">
