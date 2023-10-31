@@ -1,5 +1,5 @@
 ## ksb_example_status_win_show_timer
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/d6519ee8-f886-4ecd-9988-295416f5a80a
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/3bafd656-66d5-4bae-97b9-48ec6c110c1d
 
 

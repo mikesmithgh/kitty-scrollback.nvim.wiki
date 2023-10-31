@@ -1,5 +1,5 @@
-## ksb_example_paste_win_hide_footer
+## ksb_example_paste_win_hide_mappings
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/c6bdba9b-46fa-4b78-a3dd-e5fdfe3884cd
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/3b87a6e0-f23b-4a90-826d-c108bb4f9c98
 
 

@@ -1,5 +1,5 @@
 ## ksb_builtin_last_visited_cmd_output
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/07e2ede1-27a7-4a59-bff0-1d2306b83da3
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/2eba3987-986b-41c4-9bb3-df1ded4ac0b5
 
 

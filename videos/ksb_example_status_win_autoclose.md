@@ -1,5 +1,5 @@
 ## ksb_example_status_win_autoclose
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/94cfdc78-770c-4c2a-9e0f-cc350bb8b283
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/42baa2bc-f58b-4d67-b8e9-dd64d4f52a6d
 
 

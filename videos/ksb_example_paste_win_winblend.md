@@ -1,5 +1,5 @@
 ## ksb_example_paste_win_winblend
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/9d11ebce-5e83-4e16-b745-0c1cf16ce452
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/7fbfca1b-3696-47bb-a448-16bbfe200ad3
 
 

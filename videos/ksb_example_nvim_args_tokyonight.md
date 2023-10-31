@@ -1,5 +1,5 @@
 ## ksb_example_nvim_args_tokyonight
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/5f3b153f-8db5-4d45-b6e9-247a07d066af
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/d3176201-7e2e-4553-9be8-3417b5110140
 
 
