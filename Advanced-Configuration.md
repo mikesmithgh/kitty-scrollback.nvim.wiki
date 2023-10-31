@@ -108,12 +108,25 @@ end
 
 ---
 
-<p align="center"><b>ksb_example_last_visited_cmd_output_plain</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_06_ksb_example_last_visited_cmd_output_plain.gif">
-<a href="ksb_example_last_visited_cmd_output_plain">
+<p align="center"><b>ksb_example_get_text_last_visited_cmd_output_plain</b></p>
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_06_ksb_example_get_text_last_visited_cmd_output_plain.gif">
+<a href="ksb_example_get_text_last_visited_cmd_output_plain">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
+**Configuration**
+
+- Source: [example.lua#L96](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L96)
+```lua
+function()
+  return {
+    kitty_get_text = {
+      extent = 'last_visited_cmd_output',
+      ansi = false,
+    },
+  }
+end
+```
 
 ---
 

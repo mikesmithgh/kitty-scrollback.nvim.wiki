@@ -45,7 +45,7 @@ local wiki_order = {
   "ksb_builtin_last_cmd_output",
   "ksb_example_get_text_last_cmd_output_plain",
   "ksb_builtin_last_visited_cmd_output",
-  "ksb_example_last_visited_cmd_output_plain",
+  "ksb_example_get_text_last_visited_cmd_output_plain",
   "ksb_example_callbacks",
   "ksb_example_status_win_autoclose",
   "ksb_example_status_win_show_timer",
