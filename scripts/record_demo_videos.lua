@@ -224,7 +224,7 @@ printf "\\033[0m\\n"
 ]])
 pause()
 kitty_remote_send_text([[
-exa --tree --icons lua
+exa --tree --icons ../kitty-scrollback.nvim/lua
 ]])
 pause()
 kitty_remote_send_text([[
