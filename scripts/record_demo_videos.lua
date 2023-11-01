@@ -294,7 +294,7 @@ for i = 1, 3 do
 end
 
 stop_screencapture()
-start_screencapture("ksb_builtin_last_visited_cmd_output_plain")
+start_screencapture("ksb_example_get_text_last_visited_cmd_output_plain")
 
 move_to_first_prompt()
 for i = 1, 3 do
