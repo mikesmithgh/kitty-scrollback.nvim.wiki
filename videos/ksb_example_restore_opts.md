@@ -1,5 +1,5 @@
 <p align='center'><b>ksb_example_restore_opts</b></p>
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/89da08a5-12d9-4189-900d-94adbd23dbb2
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/e6b93a50-7d9d-4dc0-89c9-e147adca7e67
 
 

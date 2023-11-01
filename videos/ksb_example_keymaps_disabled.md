@@ -1,5 +1,5 @@
 <p align='center'><b>ksb_example_keymaps_disabled</b></p>
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/338aea8e-37e7-4aca-9cf3-44298b2916e0
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/d627ad65-d9be-47f4-9a14-5659c8021dd1
 
 

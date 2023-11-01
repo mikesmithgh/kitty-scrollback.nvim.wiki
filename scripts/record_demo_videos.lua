@@ -649,6 +649,13 @@ ksb_e( -- ready
 )
 
 stop_screencapture()
+start_screencapture("ksb_builtin_checkhealth")
+
+ksb_b({ "--config", "ksb_builtin_checkhealth" }, {
+  show_text = false,
+})
+
+stop_screencapture()
 start_screencapture("ksb_example_nvim_args_cellular_automation")
 
 ksb_e( -- ready
@@ -659,19 +666,12 @@ ksb_e( -- ready
   },
   {
     before = 2,
-    after = 6,
+    after = 7,
     msg = [[
 # cellular-automaton.nvim (https://github.com/Eandrju/cellular-automaton.nvim)\n\n> A useless plugin that might help you cope with stubbornly broken tests or overall lack of sense in life.\n> It lets you execute aesthetically pleasing, cellular automaton animations based on the content of neovim buffer.
 ]],
   }
 )
-
-stop_screencapture()
-start_screencapture("ksb_builtin_checkhealth")
-
-ksb_b({ "--config", "ksb_builtin_checkhealth" }, {
-  show_text = false,
-})
 
 stop_screencapture()
 

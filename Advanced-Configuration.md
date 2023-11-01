@@ -826,17 +826,8 @@ end
 
 ---
 
-<p align="center"><b>ksb_example_nvim_args_cellular_automation</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_35_ksb_example_nvim_args_cellular_automation.gif">
-<a href="ksb_example_nvim_args_cellular_automation">
-  <div align="center"><sup>(click for video)<sup></div>
-</a>
-
-
----
-
 <p align="center"><b>ksb_builtin_checkhealth</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_36_ksb_builtin_checkhealth.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_35_ksb_builtin_checkhealth.gif">
 <a href="ksb_builtin_checkhealth">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
@@ -851,6 +842,15 @@ function()
   }
 end
 ```
+
+---
+
+<p align="center"><b>ksb_example_nvim_args_cellular_automation</b></p>
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_36_ksb_example_nvim_args_cellular_automation.gif">
+<a href="ksb_example_nvim_args_cellular_automation">
+  <div align="center"><sup>(click for video)<sup></div>
+</a>
+
 
 ---
 
