@@ -98,7 +98,7 @@ for idx, name in pairs(wiki_order) do
         .. config_type
         .. ".lua#L"
         .. ln
-        .. "](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/"
+        .. "](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/"
         .. config_type
         .. ".lua#L"
         .. ln

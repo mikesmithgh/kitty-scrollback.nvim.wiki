@@ -6,7 +6,7 @@
 
 **Configuration**
 
-- Source: [builtin.lua#L5](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L5)
+- Source: [builtin.lua#L5](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua#L5)
 ```lua
 function()
   return {
@@ -28,7 +28,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L48](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L48)
+- Source: [example.lua#L48](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L48)
 ```lua
 function()
   return {
@@ -50,7 +50,7 @@ end
 
 **Configuration**
 
-- Source: [builtin.lua#L13](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L13)
+- Source: [builtin.lua#L13](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua#L13)
 ```lua
 function()
   return {
@@ -72,7 +72,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L72](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L72)
+- Source: [example.lua#L72](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L72)
 ```lua
 function()
   return {
@@ -94,7 +94,7 @@ end
 
 **Configuration**
 
-- Source: [builtin.lua#L21](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L21)
+- Source: [builtin.lua#L21](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua#L21)
 ```lua
 function()
   return {
@@ -116,7 +116,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L96](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L96)
+- Source: [example.lua#L96](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L96)
 ```lua
 function()
   return {
@@ -138,7 +138,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L10](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L10)
+- Source: [example.lua#L10](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L10)
 ```lua
 function()
   local msg = {}
@@ -190,7 +190,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L308](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L308)
+- Source: [example.lua#L308](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L308)
 ```lua
 function()
   return {
@@ -211,7 +211,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L322](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L322)
+- Source: [example.lua#L322](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L322)
 ```lua
 function()
   return {
@@ -237,7 +237,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L334](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L334)
+- Source: [example.lua#L334](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L334)
 ```lua
 function()
   return {
@@ -258,7 +258,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L341](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L341)
+- Source: [example.lua#L341](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L341)
 ```lua
 function()
   return {
@@ -279,7 +279,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L56](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L56)
+- Source: [example.lua#L56](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L56)
 ```lua
 function()
   return {
@@ -301,7 +301,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L64](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L64)
+- Source: [example.lua#L64](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L64)
 ```lua
 function()
   return {
@@ -323,7 +323,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L80](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L80)
+- Source: [example.lua#L80](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L80)
 ```lua
 function()
   return {
@@ -345,7 +345,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L88](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L88)
+- Source: [example.lua#L88](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L88)
 ```lua
 function()
   return {
@@ -367,7 +367,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L104](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L104)
+- Source: [example.lua#L104](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L104)
 ```lua
 function()
   return {
@@ -389,7 +389,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L112](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L112)
+- Source: [example.lua#L112](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L112)
 ```lua
 function()
   return {
@@ -411,7 +411,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L120](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L120)
+- Source: [example.lua#L120](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L120)
 ```lua
 function()
   return {
@@ -433,7 +433,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L137](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L137)
+- Source: [example.lua#L137](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L137)
 ```lua
 function()
   return {
@@ -455,7 +455,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L128](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L128)
+- Source: [example.lua#L128](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L128)
 ```lua
 function()
   return {
@@ -478,7 +478,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L145](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L145)
+- Source: [example.lua#L145](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L145)
 ```lua
 function()
   return {
@@ -531,7 +531,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L184](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L184)
+- Source: [example.lua#L184](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L184)
 ```lua
 function()
   vim.keymap.set({ 'v' }, 'sY', '<Plug>(KsbVisualYankLine)', {})
@@ -559,7 +559,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L198](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L198)
+- Source: [example.lua#L198](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L198)
 ```lua
 function()
   return {
@@ -578,7 +578,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L203](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L203)
+- Source: [example.lua#L203](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L203)
 ```lua
 function()
   return {
@@ -629,7 +629,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L240](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L240)
+- Source: [example.lua#L240](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L240)
 ```lua
 function()
   return {
@@ -650,7 +650,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L247](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L247)
+- Source: [example.lua#L247](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L247)
 ```lua
 function()
   return {
@@ -673,7 +673,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L263](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L263)
+- Source: [example.lua#L263](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L263)
 ```lua
 function()
   return {
@@ -694,7 +694,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L256](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L256)
+- Source: [example.lua#L256](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L256)
 ```lua
 function()
   return {
@@ -715,7 +715,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L270](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L270)
+- Source: [example.lua#L270](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L270)
 ```lua
 function()
   return {
@@ -736,7 +736,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L277](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L277)
+- Source: [example.lua#L277](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L277)
 ```lua
 function()
   return {
@@ -774,7 +774,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L301](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L301)
+- Source: [example.lua#L301](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L301)
 ```lua
 function()
   vim.o.termguicolors = true
@@ -795,7 +795,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L315](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/example.lua#L315)
+- Source: [example.lua#L315](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L315)
 ```lua
 function()
   return {
@@ -843,7 +843,7 @@ end
 
 **Configuration**
 
-- Source: [builtin.lua#L29](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/setup-config/lua/kitty-scrollback/configs/builtin.lua#L29)
+- Source: [builtin.lua#L29](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua#L29)
 ```lua
 function()
   return {
