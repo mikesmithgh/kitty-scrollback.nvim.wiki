@@ -594,7 +594,7 @@ start_screencapture("ksb_example_restore_opts")
 
 ksb_e({ "--config", "ksb_example_restore_opts" }, {
   msg = [[
-restore_options is true, original values of overriden options have been restored. For example, line numbers
+restore_options is true, original values of overridden options have been restored. For example, line numbers
 ]],
 })
 
