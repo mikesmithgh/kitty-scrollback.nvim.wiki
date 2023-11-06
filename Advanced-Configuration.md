@@ -190,7 +190,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L308](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L308)
+- Source: [example.lua#L317](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L317)
 ```lua
 function()
   return {
@@ -211,7 +211,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L322](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L322)
+- Source: [example.lua#L331](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L331)
 ```lua
 function()
   return {
@@ -237,7 +237,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L334](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L334)
+- Source: [example.lua#L343](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L343)
 ```lua
 function()
   return {
@@ -258,7 +258,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L341](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L341)
+- Source: [example.lua#L350](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L350)
 ```lua
 function()
   return {
@@ -516,6 +516,10 @@ function()
       KittyScrollbackNvimPasteWinFloatTitle = {
         link = 'IncSearch',
       },
+      KittyScrollbackNvimVisual = {
+        bg = 'Pink',
+        fg = 'Black',
+      },
     },
   }
 end
@@ -523,15 +527,34 @@ end
 
 ---
 
+<p align="center"><b>ksb_example_visual_selection_highlight_mode_reverse</b></p>
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_22_ksb_example_visual_selection_highlight_mode_reverse.gif">
+<a href="ksb_example_visual_selection_highlight_mode_reverse">
+  <div align="center"><sup>(click for video)<sup></div>
+</a>
+
+**Configuration**
+
+- Source: [example.lua#L188](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L188)
+```lua
+function()
+  return {
+    visual_selection_highlight_mode = 'reverse',
+  }
+end
+```
+
+---
+
 <p align="center"><b>ksb_example_keymaps_custom</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_22_ksb_example_keymaps_custom.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_23_ksb_example_keymaps_custom.gif">
 <a href="ksb_example_keymaps_custom">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 **Configuration**
 
-- Source: [example.lua#L184](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L184)
+- Source: [example.lua#L193](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L193)
 ```lua
 function()
   vim.keymap.set({ 'v' }, 'sY', '<Plug>(KsbVisualYankLine)', {})
@@ -552,14 +575,14 @@ end
 ---
 
 <p align="center"><b>ksb_example_keymaps_disabled</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_23_ksb_example_keymaps_disabled.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_24_ksb_example_keymaps_disabled.gif">
 <a href="ksb_example_keymaps_disabled">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 **Configuration**
 
-- Source: [example.lua#L198](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L198)
+- Source: [example.lua#L207](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L207)
 ```lua
 function()
   return {
@@ -571,14 +594,14 @@ end
 ---
 
 <p align="center"><b>ksb_example_paste_win_filetype</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_24_ksb_example_paste_win_filetype.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_25_ksb_example_paste_win_filetype.gif">
 <a href="ksb_example_paste_win_filetype">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 **Configuration**
 
-- Source: [example.lua#L203](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L203)
+- Source: [example.lua#L212](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L212)
 ```lua
 function()
   return {
@@ -622,14 +645,14 @@ end
 ---
 
 <p align="center"><b>ksb_example_paste_win_hide_mappings</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_25_ksb_example_paste_win_hide_mappings.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_26_ksb_example_paste_win_hide_mappings.gif">
 <a href="ksb_example_paste_win_hide_mappings">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 **Configuration**
 
-- Source: [example.lua#L240](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L240)
+- Source: [example.lua#L249](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L249)
 ```lua
 function()
   return {
@@ -643,14 +666,14 @@ end
 ---
 
 <p align="center"><b>ksb_example_paste_win_highlight_as_float</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_26_ksb_example_paste_win_highlight_as_float.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_27_ksb_example_paste_win_highlight_as_float.gif">
 <a href="ksb_example_paste_win_highlight_as_float">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 **Configuration**
 
-- Source: [example.lua#L247](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L247)
+- Source: [example.lua#L256](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L256)
 ```lua
 function()
   return {
@@ -666,14 +689,14 @@ end
 ---
 
 <p align="center"><b>ksb_example_paste_win_register_disabled</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_27_ksb_example_paste_win_register_disabled.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_28_ksb_example_paste_win_register_disabled.gif">
 <a href="ksb_example_paste_win_register_disabled">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 **Configuration**
 
-- Source: [example.lua#L263](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L263)
+- Source: [example.lua#L272](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L272)
 ```lua
 function()
   return {
@@ -687,14 +710,14 @@ end
 ---
 
 <p align="center"><b>ksb_example_paste_win_register</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_28_ksb_example_paste_win_register.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_29_ksb_example_paste_win_register.gif">
 <a href="ksb_example_paste_win_register">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 **Configuration**
 
-- Source: [example.lua#L256](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L256)
+- Source: [example.lua#L265](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L265)
 ```lua
 function()
   return {
@@ -708,14 +731,14 @@ end
 ---
 
 <p align="center"><b>ksb_example_paste_win_winblend</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_29_ksb_example_paste_win_winblend.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_30_ksb_example_paste_win_winblend.gif">
 <a href="ksb_example_paste_win_winblend">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 **Configuration**
 
-- Source: [example.lua#L270](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L270)
+- Source: [example.lua#L279](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L279)
 ```lua
 function()
   return {
@@ -729,14 +752,14 @@ end
 ---
 
 <p align="center"><b>ksb_example_paste_win_winopts</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_30_ksb_example_paste_win_winopts.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_31_ksb_example_paste_win_winopts.gif">
 <a href="ksb_example_paste_win_winopts">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 **Configuration**
 
-- Source: [example.lua#L277](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L277)
+- Source: [example.lua#L286](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L286)
 ```lua
 function()
   return {
@@ -767,14 +790,14 @@ end
 ---
 
 <p align="center"><b>ksb_example_restore_opts</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_31_ksb_example_restore_opts.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_32_ksb_example_restore_opts.gif">
 <a href="ksb_example_restore_opts">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 **Configuration**
 
-- Source: [example.lua#L301](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L301)
+- Source: [example.lua#L310](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L310)
 ```lua
 function()
   vim.o.termguicolors = true
@@ -788,14 +811,14 @@ end
 ---
 
 <p align="center"><b>ksb_example_status_win_disabled</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_32_ksb_example_status_win_disabled.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_33_ksb_example_status_win_disabled.gif">
 <a href="ksb_example_status_win_disabled">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 **Configuration**
 
-- Source: [example.lua#L315](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L315)
+- Source: [example.lua#L324](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L324)
 ```lua
 function()
   return {
@@ -809,7 +832,7 @@ end
 ---
 
 <p align="center"><b>ksb_example_env_nvim_appname</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_33_ksb_example_env_nvim_appname.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_34_ksb_example_env_nvim_appname.gif">
 <a href="ksb_example_env_nvim_appname">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
@@ -818,7 +841,7 @@ end
 ---
 
 <p align="center"><b>ksb_example_nvim_args_tokyonight</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_34_ksb_example_nvim_args_tokyonight.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_35_ksb_example_nvim_args_tokyonight.gif">
 <a href="ksb_example_nvim_args_tokyonight">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
@@ -827,7 +850,7 @@ end
 ---
 
 <p align="center"><b>ksb_builtin_checkhealth</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_35_ksb_builtin_checkhealth.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_36_ksb_builtin_checkhealth.gif">
 <a href="ksb_builtin_checkhealth">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
@@ -846,7 +869,7 @@ end
 ---
 
 <p align="center"><b>ksb_example_nvim_args_cellular_automation</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_36_ksb_example_nvim_args_cellular_automation.gif">
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_37_ksb_example_nvim_args_cellular_automation.gif">
 <a href="ksb_example_nvim_args_cellular_automation">
   <div align="center"><sup>(click for video)<sup></div>
 </a>

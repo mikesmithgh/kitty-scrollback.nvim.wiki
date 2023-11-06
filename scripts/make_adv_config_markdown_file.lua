@@ -61,6 +61,7 @@ local wiki_order = {
   "ksb_example_get_text_selection_plain",
   "ksb_example_get_text_selection_keep_selection",
   "ksb_example_highlight_overrides",
+  "ksb_example_visual_selection_highlight_mode_reverse",
   "ksb_example_keymaps_custom",
   "ksb_example_keymaps_disabled",
   "ksb_example_paste_win_filetype",

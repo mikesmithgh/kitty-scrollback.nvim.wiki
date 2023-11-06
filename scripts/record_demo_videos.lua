@@ -457,9 +457,42 @@ ksb_e({
   "ksb_example_highlight_overrides",
 }, { msg = [[
 Custom KittyScrollbackNvim highlight overrides
-]] })
+]], keep_open = true })
+kitty_remote_send_text([[VG]])
+pause(2)
+kitty_remote_send_text([[\e\e]])
+pause()
+kitty_remote_send_text([[V15k]])
+pause(2)
+kitty_remote_close_window()
+pause()
 
 stop_screencapture()
+
+start_screencapture("ksb_example_visual_selection_highlight_mode_reverse")
+
+ksb_e({
+  "--config",
+  "ksb_example_visual_selection_highlight_mode_reverse",
+}, {
+  msg = [[
+ksb_example_visual_selection_highlight_mode is set to 'reverse'
+visual selection in scrollback buffer window is revered
+visual selection in other windows is the same as hl-Visual
+]],
+  keep_open = true,
+})
+kitty_remote_send_text([[VG]])
+pause(2)
+kitty_remote_send_text([[\e\e]])
+pause()
+kitty_remote_send_text([[V15k]])
+pause(2)
+kitty_remote_close_window()
+pause()
+
+stop_screencapture()
+
 start_screencapture("ksb_example_keymaps_custom")
 
 ksb_e(
