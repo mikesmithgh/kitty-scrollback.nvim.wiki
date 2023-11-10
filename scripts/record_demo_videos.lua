@@ -2,7 +2,7 @@
 
 local tmpdir = vim.system({ "mktemp", "-d" }):wait().stdout:gsub("\n", "")
 local tmpsock = tmpdir .. "/kitty-scrollback-nvim.sock"
-local now = vim.fn.strftime("%d-%m-%Y %H:%M:%S", vim.fn.localtime())
+local now = vim.fn.strftime("%m-%d-%Y %H:%M:%S", vim.fn.localtime())
 local cowthink_stdout = vim.system({ "cowthink", "-f", "/opt/homebrew/share/cows/stegosaurus.cow", "nice @" .. now }):wait().stdout or ""
 
 local kitty_cmd = {
@@ -224,7 +224,7 @@ printf "\\033[0m\\n"
 ]])
 pause()
 kitty_remote_send_text([[
-exa --tree --icons ../kitty-scrollback.nvim/lua
+eza --tree --icons ../kitty-scrollback.nvim/lua
 ]])
 pause()
 kitty_remote_send_text([[
@@ -237,7 +237,10 @@ kitty_remote_send_text([[\x04]]) -- <C-d>
 pause()
 kitty_remote_send_text([[
 figlet -f cyberlarge -c -w 165 kitty-scrollback.nvim | lolcat
-
+]])
+pause()
+kitty_remote_send_text([[
+colortest
 
 
 ]])

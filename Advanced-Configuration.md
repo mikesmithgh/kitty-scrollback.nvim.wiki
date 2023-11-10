@@ -190,7 +190,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L317](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L317)
+- Source: [example.lua#L320](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L320)
 ```lua
 function()
   return {
@@ -211,7 +211,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L331](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L331)
+- Source: [example.lua#L334](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L334)
 ```lua
 function()
   return {
@@ -237,7 +237,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L343](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L343)
+- Source: [example.lua#L346](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L346)
 ```lua
 function()
   return {
@@ -258,7 +258,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L350](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L350)
+- Source: [example.lua#L353](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L353)
 ```lua
 function()
   return {
@@ -481,6 +481,9 @@ end
 - Source: [example.lua#L145](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L145)
 ```lua
 function()
+  for i = 0, 15 do
+    vim.g['terminal_color_' .. i] = 'Cyan'
+  end
   return {
     highlight_overrides = {
       KittyScrollbackNvimNormal = {
@@ -535,7 +538,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L188](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L188)
+- Source: [example.lua#L191](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L191)
 ```lua
 function()
   return {
@@ -554,7 +557,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L193](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L193)
+- Source: [example.lua#L196](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L196)
 ```lua
 function()
   vim.keymap.set({ 'v' }, 'sY', '<Plug>(KsbVisualYankLine)', {})
@@ -582,7 +585,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L207](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L207)
+- Source: [example.lua#L210](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L210)
 ```lua
 function()
   return {
@@ -601,7 +604,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L212](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L212)
+- Source: [example.lua#L215](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L215)
 ```lua
 function()
   return {
@@ -652,7 +655,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L249](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L249)
+- Source: [example.lua#L252](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L252)
 ```lua
 function()
   return {
@@ -673,7 +676,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L256](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L256)
+- Source: [example.lua#L259](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L259)
 ```lua
 function()
   return {
@@ -696,7 +699,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L272](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L272)
+- Source: [example.lua#L275](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L275)
 ```lua
 function()
   return {
@@ -717,7 +720,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L265](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L265)
+- Source: [example.lua#L268](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L268)
 ```lua
 function()
   return {
@@ -738,7 +741,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L279](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L279)
+- Source: [example.lua#L282](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L282)
 ```lua
 function()
   return {
@@ -759,7 +762,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L286](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L286)
+- Source: [example.lua#L289](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L289)
 ```lua
 function()
   return {
@@ -797,7 +800,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L310](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L310)
+- Source: [example.lua#L313](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L313)
 ```lua
 function()
   vim.o.termguicolors = true
@@ -818,7 +821,7 @@ end
 
 **Configuration**
 
-- Source: [example.lua#L324](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L324)
+- Source: [example.lua#L327](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L327)
 ```lua
 function()
   return {
