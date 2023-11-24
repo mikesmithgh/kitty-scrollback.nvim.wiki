@@ -1,5 +1,10 @@
 #!/usr/bin/env nvim -l
 
+if vim.fn.has("nvim-0.10") <= 0 then
+  vim.opt.runtimepath:append("/Users/mike/gitrepos/kitty-scrollback.nvim")
+  require("kitty-scrollback.backport").setup()
+end
+
 local tmpdir = vim.system({ "mktemp", "-d" }):wait().stdout:gsub("\n", "")
 local tmpsock = tmpdir .. "/kitty-scrollback-nvim.sock"
 local now = vim.fn.strftime("%m-%d-%Y %H:%M:%S", vim.fn.localtime())
