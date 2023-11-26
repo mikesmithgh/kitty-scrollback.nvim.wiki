@@ -1,5 +1,5 @@
 <p align='center'><b>ksb_example_paste_win_register</b></p>
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/a4a95615-cd13-4679-8546-0f2534dc19cb
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/5bc096fd-c877-4167-8338-ffc89c465d61
 
 

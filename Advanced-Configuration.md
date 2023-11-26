@@ -229,9 +229,9 @@ end
 
 ---
 
-<p align="center"><b>ksb_example_status_win_simple</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_10_ksb_example_status_win_simple.gif">
-<a href="ksb_example_status_win_simple">
+<p align="center"><b>ksb_example_status_win_nvim</b></p>
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_10_ksb_example_status_win_nvim.gif">
+<a href="ksb_example_status_win_nvim">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
@@ -242,7 +242,9 @@ end
 function()
   return {
     status_window = {
-      style_simple = true,
+      icons = {
+        nvim = '',
+      },
     },
   }
 end
@@ -250,20 +252,20 @@ end
 
 ---
 
-<p align="center"><b>ksb_example_status_win_try_detect_nerd_fonts</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_11_ksb_example_status_win_try_detect_nerd_fonts.gif">
-<a href="ksb_example_status_win_try_detect_nerd_fonts">
+<p align="center"><b>ksb_example_status_win_simple</b></p>
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_11_ksb_example_status_win_simple.gif">
+<a href="ksb_example_status_win_simple">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
 **Configuration**
 
-- Source: [example.lua#L353](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L353)
+- Source: [example.lua#L355](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/example.lua#L355)
 ```lua
 function()
   return {
     status_window = {
-      style_simple = not require('kitty-scrollback.kitty_commands').try_detect_nerd_font(),
+      style_simple = true,
     },
   }
 end

@@ -1,5 +1,5 @@
 <p align='center'><b>ksb_example_get_text_selection</b></p>
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/a1a2988b-c594-482a-9c05-929586e87b05
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/b897f7c8-61c6-4560-aa02-8e83e9ff3f8c
 
 

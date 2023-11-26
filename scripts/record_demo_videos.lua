@@ -30,7 +30,7 @@ local function kitty_remote_send_text_cmd(txt)
 end
 
 local function kitty_remote_send_text(txt, ...)
-  return vim.system(kitty_remote_send_text_cmd(txt), ...)
+  return vim.system(kitty_remote_send_text_cmd(txt), ...):wait()
 end
 
 local function kitty_remote_set_title_cmd(title)
@@ -46,7 +46,7 @@ local function kitty_remote_close_window_cmd()
 end
 
 local function kitty_remote_close_window()
-  return vim.system(kitty_remote_close_window_cmd())
+  return vim.system(kitty_remote_close_window_cmd()):wait()
 end
 
 local function kitty_remote_ls_cmd()
@@ -90,7 +90,7 @@ local function pause(delay)
 end
 
 local function kitty_remote_kitten_kitty_scroll_prompt_and_pause(direction, select_cmd_output, ...)
-  local result = vim.system(kitty_remote_kitten_kitty_scroll_prompt_cmd(direction, select_cmd_output), ...)
+  local result = vim.system(kitty_remote_kitten_kitty_scroll_prompt_cmd(direction, select_cmd_output), ...):wait()
   pause(1)
   return result
 end
@@ -339,23 +339,21 @@ status_window show_timer is true, show timer while loading screen is waiting for
 })
 
 stop_screencapture()
+start_screencapture("ksb_example_status_win_nvim")
+
+ksb_e(
+  { "--config", "ksb_example_status_win_nvim" },
+  { msg = [[
+status_window icons nvim is '', use nerd font icon '' instead of nerd font icon ''
+]] }
+)
+
+stop_screencapture()
 start_screencapture("ksb_example_status_win_simple")
 
 ksb_e({ "--config", "ksb_example_status_win_simple" }, { msg = [[
 status_window style_simple is true, use plaintext instead of nerd font icons
 ]] })
-
-stop_screencapture()
-start_screencapture("ksb_example_status_win_try_detect_nerd_fonts")
-
-ksb_e({ "--config", "ksb_example_status_win_try_detect_nerd_fonts" }, {
-  before = 4,
-  after = 8,
-  msg = [[
-\ea Attempt to automatically determine if Nerd Fonts are available on the system and set the value of status_window style_simple.
-This is only intended for use in mini.sh
-]],
-})
 
 stop_screencapture()
 start_screencapture("ksb_example_get_text_first_cmd_output_on_screen")
@@ -476,7 +474,6 @@ kitty_remote_close_window()
 pause()
 
 stop_screencapture()
-
 start_screencapture("ksb_example_visual_selection_highlight_mode_reverse")
 
 ksb_e({
