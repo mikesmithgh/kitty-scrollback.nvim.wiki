@@ -17,7 +17,7 @@ uploaded_movs=(
 	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/005abcc9-8582-4561-9b5e-9ebb02f2eb21
 	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/aa0ab37f-f44a-48eb-be7e-8a53acf37660
 	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/592d23ab-7cc8-4e7e-a413-533d7bb19dda
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/0163b6d6-e326-4ea0-83f9-38717056bfab
+	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/bbc4841d-89fb-4cdd-9b4e-bc40cf6c36b3
 	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/ce726e86-b084-4d34-9138-89067afc3566
 	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/7f7d1df2-97c5-4454-b590-4f0bf6d37c36
 	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/b4556f82-6d3d-42ff-bfcb-7be3dc1df864

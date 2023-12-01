@@ -339,7 +339,7 @@ stop_screencapture()
 start_screencapture("ksb_example_status_win_show_timer")
 
 ksb_e({ "--config", "ksb_example_status_win_show_timer" }, {
-  before = 6,
+  before = 10,
   msg = [[
 status_window show_timer is true, show timer while loading screen is waiting for kitty-scrollback.nvim to finish processing the scrollback buffer
 ]],

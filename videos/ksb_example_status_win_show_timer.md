@@ -1,5 +1,5 @@
 <p align='center'><b>ksb_example_status_win_show_timer</b></p>
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/0163b6d6-e326-4ea0-83f9-38717056bfab
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/bbc4841d-89fb-4cdd-9b4e-bc40cf6c36b3
 
 
