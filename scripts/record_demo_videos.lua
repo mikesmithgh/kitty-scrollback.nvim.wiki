@@ -216,6 +216,13 @@ end
 -- kitty_remote_set_title('kitty-scrollback.nvim demo @ ' .. now)
 pause(3) -- wait for PS1 prompt
 
+kitty_remote_send_text([[
+cd /Users/mike/gitrepos/kitty-scrollback.nvim
+]])
+pause(2)
+kitty_remote_send_text("clear\n")
+pause(2)
+
 start_screencapture("ksb_builtin_get_text_all")
 
 kitty_remote_send_text([[
