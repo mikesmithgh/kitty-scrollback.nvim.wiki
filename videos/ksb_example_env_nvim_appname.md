@@ -1,5 +1,5 @@
 <p align='center'><b>ksb_example_env_nvim_appname</b></p>
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/c76020ff-e46a-4218-b2d8-3d062a05e8c0
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/d18ed51e-7ebb-4280-b7ee-660bb84d557a
 
 

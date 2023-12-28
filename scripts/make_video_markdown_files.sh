@@ -8,44 +8,43 @@ mapfile -t movs < <(find assets/ -name '*.mov' |
 	rev | cut -c5- | rev | sort | cut -c35-)
 
 uploaded_movs=(
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/1c235c64-d2b7-458a-9cdf-0882b323772a
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/31f68784-4215-4cee-9358-194b415d7d7a
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/70ee90fb-58fa-4196-a4de-b606b704c328
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/c33e9f0e-c396-4ad1-976e-8ced4c121cc9
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/0e3f3048-e8f7-4783-8503-6b532ead8595
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/924a50e3-d1cc-4728-9cfc-c61cf21f2d93
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/005abcc9-8582-4561-9b5e-9ebb02f2eb21
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/aa0ab37f-f44a-48eb-be7e-8a53acf37660
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/592d23ab-7cc8-4e7e-a413-533d7bb19dda
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/bbc4841d-89fb-4cdd-9b4e-bc40cf6c36b3
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/ce726e86-b084-4d34-9138-89067afc3566
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/7f7d1df2-97c5-4454-b590-4f0bf6d37c36
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/b4556f82-6d3d-42ff-bfcb-7be3dc1df864
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/03d47f0b-57f9-40f0-aad8-11904a5d1a81
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/5959d002-9feb-426a-a6c7-7096a1d682dd
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/9868faf2-8731-4194-9d7d-b1e3066d7731
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/1e2f9575-f4c0-4d05-bf31-eea40949b687
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/f95e4eed-77a7-4805-91b6-bd9d89366a4d
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/ddfc75cf-bd24-43f8-a70f-c538ea0ff69c
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/3025811d-2d37-4fb9-86fc-1c28d65a1cb0
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/ba703d19-06dc-4140-b76b-33df40748f70
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/e73a64c3-23e9-42d1-bf83-1653d46b74d1
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/5004f5f4-0f9f-44f8-a905-2e278001b12c
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/7d04749f-b6ee-4cb7-a51f-f82def6cf3cd
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/dea0b181-b20b-4b5d-901b-99531285a77b
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/e650ed6f-e9d9-40b1-96b7-102eb9a6ee1b
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/2d0ec378-93f6-4a2b-a89a-a414fb320768
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/aaf3e918-e50d-4534-a9c9-6cd676abe953
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/bec3eec0-fd04-42c5-9249-4fc63e71ffd1
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/3fef531f-9fc3-49ad-8ec7-df8058f6167f
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/7a532694-b938-4cf1-a3b1-2971b793c129
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/3b58657b-b80b-4fd6-ab80-05a0308383c9
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/aec9d8b7-4444-45f8-8a1c-2635e4a4afd9
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/6e9ce241-dc7e-463b-842e-1e06ebcca45b
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/c76020ff-e46a-4218-b2d8-3d062a05e8c0
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/c4d0bf23-a5b8-4e55-a3ce-f83429a1eb68
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/6b399aab-5349-4484-94f9-96b12e761574
-	https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/79944ddb-ac41-46a4-a615-f28f5b81d374
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/d5ef0bd1-adba-4302-b05d-b01df53c8c28
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/95b51e35-cbd1-41ca-ba08-2cd8e77bd516
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/ec54b0f5-cc7e-44de-9670-3c1c730adcdf
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/d0cbed06-f859-43d9-8af8-de0bf475945f
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/460cc0c4-0ef4-45d9-a65f-586e038fb1be
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/27f7dfde-39c3-4b2b-875b-dbc46e91defb
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/59281b17-5181-4d1b-8ab9-388daadfd83f
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/fef12de2-813e-4ad7-8f2e-a65070b90ae9
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/5eb06791-b9e7-415a-a2ab-de47e0b0be5c
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/53f866a3-9963-489f-b84a-4337b72d7a33
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/7274d1ce-08c8-4b76-96fb-55c77386aaa3
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/458edccb-93ba-45e4-a700-ced2e735b75b
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/14a683d8-3a8d-487a-ae71-a906f6b29eeb
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/c5d2c454-d3aa-4d4a-a75e-21f870135e69
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/98e429e5-6d59-4833-972a-e51568267cde
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/40c9efe6-0af5-4bf8-9e7e-99f2e0b660ce
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/2f4616ca-9f9d-45e3-8df8-7cec25ee0d00
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/86435f52-1181-434e-abb3-1a97e502bd89
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/c3d3e134-535b-4a62-8c39-c1e67053ba36
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/50e15f6b-8cff-49c8-b981-81c6912558ea
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/8eb15700-4529-4df1-8c82-88fd448b30cf
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/86704813-997b-4306-95ea-6ec29c06539e
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/83cb38e8-f1c3-4edd-ab50-a9e20f8527a2
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/1f9dd21e-7bb3-4d0c-b3ef-3ec5a54167fd
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/810dd3a0-5b0e-4e0f-bf05-f51355b6121a
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/b7a36f6f-7823-4f96-8491-00f9ddee3ff5
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/f02dc31f-6372-4e77-99aa-71b6c0d1be39
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/46f3a5cf-9434-47d7-8878-1bddb689da52
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/353d884e-98bd-4fdf-bbe7-a1cfc3866d29
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/2b5fd6d7-e8a4-4db2-9a41-3f36d7e0287c
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/c772b9d8-ba35-4333-8c7d-eeee2d5a7870
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/d2036358-9190-40d7-b1ce-55cba361fc93
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/2c85e581-8e51-404a-8ad9-4478bbe1900a
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/afb70728-4ab4-4c17-a4cb-06b6abd1f7b2
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/d18ed51e-7ebb-4280-b7ee-660bb84d557a
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/4f086eea-da05-42fb-8e5c-dd69ea76ba01
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/31a291e5-c689-4768-97dc-e7bdb5ae6c32
 )
 
 idx=0

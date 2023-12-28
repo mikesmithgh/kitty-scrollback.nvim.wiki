@@ -74,9 +74,8 @@ local wiki_order = {
   "ksb_example_restore_opts",
   "ksb_example_status_win_disabled",
   "ksb_example_env_nvim_appname",
-  "ksb_example_nvim_args_tokyonight",
+  "ksb_example_nvim_args_darkblue",
   "ksb_builtin_checkhealth",
-  "ksb_example_nvim_args_cellular_automation",
 }
 
 for idx, name in pairs(wiki_order) do

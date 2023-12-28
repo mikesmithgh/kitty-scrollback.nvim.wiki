@@ -845,9 +845,9 @@ end
 
 ---
 
-<p align="center"><b>ksb_example_nvim_args_tokyonight</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_35_ksb_example_nvim_args_tokyonight.gif">
-<a href="ksb_example_nvim_args_tokyonight">
+<p align="center"><b>ksb_example_nvim_args_darkblue</b></p>
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_35_ksb_example_nvim_args_darkblue.gif">
+<a href="ksb_example_nvim_args_darkblue">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
@@ -870,15 +870,6 @@ function()
   }
 end
 ```
-
----
-
-<p align="center"><b>ksb_example_nvim_args_cellular_automation</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_37_ksb_example_nvim_args_cellular_automation.gif">
-<a href="ksb_example_nvim_args_cellular_automation">
-  <div align="center"><sup>(click for video)<sup></div>
-</a>
-
 
 ---
 
