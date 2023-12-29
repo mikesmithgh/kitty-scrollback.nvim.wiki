@@ -49,7 +49,7 @@ local wiki_order = {
   "ksb_example_callbacks",
   "ksb_example_status_win_autoclose",
   "ksb_example_status_win_show_timer",
-  "ksb_example_status_win_nvim",
+  "ksb_example_status_win_vim",
   "ksb_example_status_win_simple",
   "ksb_example_get_text_first_cmd_output_on_screen",
   "ksb_example_get_text_first_cmd_output_on_screen_plain",

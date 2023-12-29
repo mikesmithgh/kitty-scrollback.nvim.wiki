@@ -229,9 +229,9 @@ end
 
 ---
 
-<p align="center"><b>ksb_example_status_win_nvim</b></p>
-<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_10_ksb_example_status_win_nvim.gif">
-<a href="ksb_example_status_win_nvim">
+<p align="center"><b>ksb_example_status_win_vim</b></p>
+<img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_10_ksb_example_status_win_vim.gif">
+<a href="ksb_example_status_win_vim">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 
@@ -243,7 +243,7 @@ function()
   return {
     status_window = {
       icons = {
-        nvim = '',
+        nvim = '',
       },
     },
   }
@@ -488,27 +488,27 @@ function()
   end
   return {
     highlight_overrides = {
-      KittyScrollbackNvimNormal = {
+      KittyScrollbackNvimStatusWinNormal = {
         fg = '#ee82ee',
         bg = '#ee82ee',
       },
-      KittyScrollbackNvimHeart = {
+      KittyScrollbackNvimStatusWinHeartIcon = {
         fg = '#ff0000',
         bg = '#4b0082',
       },
-      KittyScrollbackNvimSpinner = {
+      KittyScrollbackNvimStatusWinSpinnerIcon = {
         fg = '#000099',
         bg = '#4b0082',
       },
-      KittyScrollbackNvimReady = {
+      KittyScrollbackNvimStatusWinReadyIcon = {
         fg = '#4b0082',
         bg = '#ffa500',
       },
-      KittyScrollbackNvimKitty = {
+      KittyScrollbackNvimStatusWinKittyIcon = {
         fg = '#ffa500',
         bg = '#000099',
       },
-      KittyScrollbackNvimVim = {
+      KittyScrollbackNvimStatusWinNvimIcon = {
         fg = '#008000',
         bg = '#000099',
       },
