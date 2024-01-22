@@ -2,40 +2,38 @@
 
 local configs = {
   ksb_builtin = vim.fn.readfile("../kitty-scrollback.nvim/lua/kitty-scrollback/configs/builtin.lua"),
-  ksb_example = vim.fn.readfile("../kitty-scrollback.nvim/lua/kitty-scrollback/configs/example.lua"),
+  ksb_example = vim.fn.readfile("../kitty-scrollback.nvim/tests/examples.lua"),
 }
 
-local result = {}
-local result_ln = {}
+local config_results = {}
 
-for config_type, config_lines in pairs(configs) do
-  local key
+for _, config_lines in pairs(configs) do
+  local result = {}
   for idx, line in pairs(config_lines) do
-    local config_name = line:match([[%[prefix.*'(.*)'%].*function()]])
-    if config_name or idx == #config_lines then
-      if key then
-        local value = result[key]
-        for i = #value, 1, -1 do
-          local prev_line = value[i]
-          local end_of_function = prev_line:match("(.*end),$")
-          if end_of_function then
-            value[i] = end_of_function
-            break
-          else
-            table.remove(value, i)
-          end
-        end
-      end
-
-      if config_name then
-        key = config_type .. "_" .. config_name
-        result_ln[key] = idx
-      end
-    elseif key then
-      local value = result[key] or { "    function()" }
-      table.insert(value, line)
-      result[key] = value
+    local config_name = line:match("^%s*(ksb_%w+_.+) = .*")
+    if config_name then
+      table.insert(result, {
+        name = config_name,
+        start = idx,
+      })
     end
+  end
+
+  for idx, v in ipairs(result) do
+    if idx == #result then
+      result[idx]["stop"] = #config_lines - 1
+    else
+      result[idx]["stop"] = result[idx + 1]["start"] - 1
+    end
+    local content = {}
+    for i = result[idx]["start"], result[idx]["stop"] do
+      table.insert(content, config_lines[i])
+    end
+    if content[1] then
+      content[1] = string.gsub(content[1], "^%s*(ksb_%w+_.+) = ", "")
+    end
+    result[idx]["content"] = content
+    config_results[v.name] = result[idx]
   end
 end
 
@@ -78,37 +76,40 @@ local wiki_order = {
   "ksb_builtin_checkhealth",
 }
 
-for idx, name in pairs(wiki_order) do
+for idx, name in ipairs(wiki_order) do
   local demo = [[
 <img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_]] .. string.format("%02d", idx) .. [[_]] .. name .. [[.gif">
 <a href="]] .. name .. [[">
   <div align="center"><sup>(click for video)<sup></div>
 </a>
 ]]
-  local fn = result[name]
-  local ln = result_ln[name]
+  local config = config_results[name] or {}
   local config_type = name:match("^ksb_(.-)_")
   vim.print([[<p align="center"><b>]] .. name .. [[</b></p>]])
   vim.print(demo)
-  if fn then
+  if config.content then
     vim.print("**Configuration**")
     vim.print("")
     vim.print(
       "- Source: ["
         .. config_type
         .. ".lua#L"
-        .. ln
+        .. config.start
+        .. "-L"
+        .. config.stop
         .. "](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/"
         .. config_type
         .. ".lua#L"
-        .. ln
+        .. config.start
+        .. "-L"
+        .. config.stop
         .. ")"
     )
     vim.print("```lua")
     vim.print(table.concat(
       vim.tbl_map(function(l)
-        return l:gsub("^    ", "")
-      end, fn),
+        return l:gsub("^  ", "")
+      end, config.content),
       "\n"
     ))
     vim.print("```")
