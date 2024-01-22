@@ -78,7 +78,7 @@ local wiki_order = {
 
 local config_paths = {
   builtin = "https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua",
-  example = "https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/tests/example.lua",
+  example = "https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/tests/example.lua",
 }
 
 for idx, name in ipairs(wiki_order) do
