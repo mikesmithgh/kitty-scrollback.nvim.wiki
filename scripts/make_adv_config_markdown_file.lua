@@ -1,8 +1,8 @@
 #!/usr/bin/env nvim -l
 
 local configs = {
-  ksb_builtin = vim.fn.readfile("../kitty-scrollback.nvim/lua/kitty-scrollback/configs/builtin.lua"),
-  ksb_example = vim.fn.readfile("../kitty-scrollback.nvim/tests/examples.lua"),
+  builtin = vim.fn.readfile("../kitty-scrollback.nvim/lua/kitty-scrollback/configs/builtin.lua"),
+  example = vim.fn.readfile("../kitty-scrollback.nvim/tests/example.lua"),
 }
 
 local config_results = {}
@@ -76,6 +76,11 @@ local wiki_order = {
   "ksb_builtin_checkhealth",
 }
 
+local config_paths = {
+  builtin = "https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua",
+  example = "https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/tests/example.lua",
+}
+
 for idx, name in ipairs(wiki_order) do
   local demo = [[
 <img src="https://github.com/mikesmithgh/kitty-scrollback.nvim/wiki/assets/kitty_scrollback_screencapture_]] .. string.format("%02d", idx) .. [[_]] .. name .. [[.gif">
@@ -85,26 +90,14 @@ for idx, name in ipairs(wiki_order) do
 ]]
   local config = config_results[name] or {}
   local config_type = name:match("^ksb_(.-)_")
+  local config_path = config_paths[config_type]
   vim.print([[<p align="center"><b>]] .. name .. [[</b></p>]])
   vim.print(demo)
   if config.content then
+    local start_stop = ("#L%s-L%s"):format(config.start, config.stop)
     vim.print("**Configuration**")
     vim.print("")
-    vim.print(
-      "- Source: ["
-        .. config_type
-        .. ".lua#L"
-        .. config.start
-        .. "-L"
-        .. config.stop
-        .. "](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/"
-        .. config_type
-        .. ".lua#L"
-        .. config.start
-        .. "-L"
-        .. config.stop
-        .. ")"
-    )
+    vim.print("- Source: [" .. config_type .. ".lua" .. start_stop .. "](" .. config_path .. start_stop .. ")")
     vim.print("```lua")
     vim.print(table.concat(
       vim.tbl_map(function(l)
