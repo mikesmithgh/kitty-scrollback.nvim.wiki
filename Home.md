@@ -1,2 +1,1 @@
-- [Advanced-Configuration](Advanced-Configuration)
-- [Advanced-Configuration-Examples](Advanced-Configuration-Examples) `// work in progress`
+- [Advanced-Configuration-Examples](Advanced-Configuration-Examples)
