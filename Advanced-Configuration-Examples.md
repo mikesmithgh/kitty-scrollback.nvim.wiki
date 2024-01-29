@@ -6,12 +6,11 @@
 
 **Configuration**
 
-- Source: [builtin.lua#L3-L8](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua#L3-L8)
+- Source: [builtin.lua#L3-L7](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua#L3-L7)
 ```lua
 {
   kitty_get_text = {
     extent = 'all',
-    ansi = true,
   },
 },
 ```
@@ -46,12 +45,11 @@
 
 **Configuration**
 
-- Source: [builtin.lua#L9-L14](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua#L9-L14)
+- Source: [builtin.lua#L8-L12](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua#L8-L12)
 ```lua
 {
   kitty_get_text = {
     extent = 'last_cmd_output',
-    ansi = true,
   },
 },
 ```
@@ -86,12 +84,11 @@
 
 **Configuration**
 
-- Source: [builtin.lua#L15-L20](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua#L15-L20)
+- Source: [builtin.lua#L13-L17](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua#L13-L17)
 ```lua
 {
   kitty_get_text = {
     extent = 'last_visited_cmd_output',
-    ansi = true,
   },
 },
 ```
@@ -804,7 +801,7 @@ end,
 
 **Configuration**
 
-- Source: [builtin.lua#L21-L23](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua#L21-L23)
+- Source: [builtin.lua#L18-L20](https://github.com/mikesmithgh/kitty-scrollback.nvim/blob/main/lua/kitty-scrollback/configs/builtin.lua#L18-L20)
 ```lua
 {
   checkhealth = true,

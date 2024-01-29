@@ -1,5 +1,5 @@
 <p align='center'><b>ksb_example_paste_win_winopts</b></p>
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/d2036358-9190-40d7-b1ce-55cba361fc93
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/e1b43233-12bd-4974-bbaf-c82b5836a7c8
 
 

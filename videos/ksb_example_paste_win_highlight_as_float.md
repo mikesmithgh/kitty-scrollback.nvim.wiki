@@ -1,5 +1,5 @@
 <p align='center'><b>ksb_example_paste_win_highlight_as_float</b></p>
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/46f3a5cf-9434-47d7-8878-1bddb689da52
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/34ac3245-130a-4170-900f-c95da05fea13
 
 

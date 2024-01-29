@@ -1,5 +1,5 @@
 <p align='center'><b>ksb_builtin_get_text_all</b></p>
 
-https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/95b51e35-cbd1-41ca-ba08-2cd8e77bd516
+https://github.com/mikesmithgh/kitty-scrollback.nvim/assets/10135646/cb99bf43-f8bd-45b4-b024-901c694423bb
 
 
