@@ -7,7 +7,6 @@ Hide kitty-scrollback.nvim buffers in the tabline.
 ```lua
 require('barbar').setup({
   auto_hide = vim.env.KITTY_SCROLLBACK_NVIM == 'true' and 1 or -1,
-  exclude_ft = { 'kitty-scrollback' },
 })
 ```
 
