@@ -1,3 +1,1 @@
-- [Advanced Configuration](Advanced-Configuration)
 - [Advanced Configuration Examples](Advanced-Configuration-Examples)
-- [Recommended Configurations](Recommended-Configurations)
