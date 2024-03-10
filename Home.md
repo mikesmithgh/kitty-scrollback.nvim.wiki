@@ -1,3 +1,54 @@
-- [Advanced Configuration](Advanced-Configuration)
-- [Advanced Configuration Examples](Advanced-Configuration-Examples)
-- [Recommended Configurations](Recommended-Configurations)
+# Advanced Configuration
+
+## Examples
+
+See [Advanced Configuration Examples](Advanced-Configuration-Examples) for detailed demos of configuration options.
+
+## Useful Configurations
+
+### Find text in scrollback buffer / start in backward search
+
+After kitty-scrollback.nvim loads, enter command-line mode with the search pattern "?" to start searching for text. The following creates a configurations with the name `search` and a mapping to open it with `kitty_mod+f`.
+
+#### Plugin Configuration
+```lua
+require('kitty-scrollback').setup({
+  search = {
+    callbacks = {
+      after_ready = function()
+        vim.api.nvim_feedkeys('?', 'n', false)
+      end,
+    },
+  },
+})
+```
+
+#### Kitten Configuration
+```
+map kitty_mod+f kitty_scrollback_nvim --config search
+```
+
+## Recommended Configurations for other plugins
+
+Recommended configurations for other plugins that may be impacted by kitty-scrollback.nvim.
+
+### [barbar.nvim](https://github.com/romgrk/barbar.nvim)
+
+Hide kitty-scrollback.nvim buffers in the tabline.
+
+```lua
+require('barbar').setup({
+  auto_hide = vim.env.KITTY_SCROLLBACK_NVIM == 'true' and 1 or -1,
+})
+```
+
+### [auto-save.nvim](https://github.com/Pocco81/auto-save.nvim)
+
+Disable auto-save.nvim when kitty-scrollback.nvim is active.
+
+```lua
+require('auto-save').setup({
+  enabled = vim.env.KITTY_SCROLLBACK_NVIM ~= 'true',
+})
+```
+
