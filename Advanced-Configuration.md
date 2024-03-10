@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Configuration Examples](#configuration-examples)
+  - [Find text in scrollback buffer / start in backward search](#find-text-in-scrollback-buffer--start-in-backward-search)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Configuration Examples
 
 ### Find text in scrollback buffer / start in backward search
