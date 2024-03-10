@@ -1,3 +1,5 @@
+## Configuration Examples
+
 ### Find text in scrollback buffer / start in backward search
 
 After kitty-scrollback.nvim loads, enter command-line mode with the search pattern "?" to start searching for text. The following creates a configurations with the name `search` and a mapping to open it with `kitty_mod+f`.
