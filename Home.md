@@ -56,7 +56,7 @@ require('barbar').setup({
 })
 ```
 
-### [auto-save.nvim](https://github.com/Pocco81/auto-save.nvim)
+### [auto-save.nvim](https://github.com/okuuva/auto-save.nvim)
 
 Disable auto-save.nvim when kitty-scrollback.nvim is active.
 
