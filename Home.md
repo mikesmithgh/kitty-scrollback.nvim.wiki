@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Advanced Configuration](#advanced-configuration)
+  - [Examples](#examples)
+  - [Useful Configurations](#useful-configurations)
+    - [Find text in scrollback buffer / start in backward search](#find-text-in-scrollback-buffer--start-in-backward-search)
+  - [Recommended Configurations for other plugins](#recommended-configurations-for-other-plugins)
+    - [barbar.nvim](#barbarnvim)
+    - [auto-save.nvim](#auto-savenvim)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Advanced Configuration
 
 ## Examples
