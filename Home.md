@@ -46,16 +46,6 @@ map kitty_mod+f kitty_scrollback_nvim --config search
 
 Recommended configurations for other plugins that may be impacted by kitty-scrollback.nvim.
 
-### [barbar.nvim](https://github.com/romgrk/barbar.nvim)
-
-Hide kitty-scrollback.nvim buffers in the tabline.
-
-```lua
-require('barbar').setup({
-  auto_hide = vim.env.KITTY_SCROLLBACK_NVIM == 'true' and 1 or -1,
-})
-```
-
 ### [auto-save.nvim](https://github.com/okuuva/auto-save.nvim)
 
 Disable auto-save.nvim when kitty-scrollback.nvim is active.
@@ -66,3 +56,22 @@ require('auto-save').setup({
 })
 ```
 
+### [auto-session](https://github.com/rmagatti/auto-session)
+
+Disable auto-session when kitty-scrollback.nvim is active.
+
+```lua
+require('auto-session').setup({
+  auto_session_enabled = vim.env.KITTY_SCROLLBACK_NVIM ~= 'true',
+})
+```
+
+### [barbar.nvim](https://github.com/romgrk/barbar.nvim)
+
+Hide kitty-scrollback.nvim buffers in the tabline.
+
+```lua
+require('barbar').setup({
+  auto_hide = vim.env.KITTY_SCROLLBACK_NVIM == 'true' and 1 or -1,
+})
+```
