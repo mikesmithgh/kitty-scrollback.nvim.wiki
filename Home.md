@@ -7,8 +7,11 @@
   - [Useful Configurations](#useful-configurations)
     - [Find text in scrollback buffer / start in backward search](#find-text-in-scrollback-buffer--start-in-backward-search)
   - [Recommended Configurations for other plugins](#recommended-configurations-for-other-plugins)
-    - [barbar.nvim](#barbarnvim)
     - [auto-save.nvim](#auto-savenvim)
+    - [auto-session](#auto-session)
+    - [barbar.nvim](#barbarnvim)
+  - [Recommended Configurations for shells](#recommended-configurations-for-shells)
+    - [Bash](#bash)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
