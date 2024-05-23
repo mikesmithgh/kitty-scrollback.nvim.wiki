@@ -75,3 +75,12 @@ require('barbar').setup({
   auto_hide = vim.env.KITTY_SCROLLBACK_NVIM == 'true' and 1 or -1,
 })
 ```
+
+## Recommended Configurations for shells
+
+### Bash
+- `kitty-scrollback.nvim` uses [bracketed paste mode](https://cirw.in/blog/bracketed-paste) when sending contents to kitty. `\e[200~` is sent to the terminal to start bracketed paste mode where `\e` represents escape. It is possible that if you have already typed escape and then opened kitty-scrollback.nvim, you will see the text `[200~` before the content you sent to kitty. This is because the first escape causes the start of the message to be `\e\e[200~` and the first `\e` interferes with the second `\e` which is starting bracketed paste mode. kitty-scrollback.nvim previously handled this is versions <= `v4.3.4` by starting the message with a [null character](https://en.wikipedia.org/wiki/Null_character) to avoid the case of two escapes. The start of the message would then look like `\e\0\e[200~` where `\e` is escape and `\0` is the null character. This worked as expected for bash, but causes empty spaces to be displayed for other shells like fish. kitty-scrollback.nvim no longer sends the null character and it is recommended to replace two escapes to a no operation in bash to avoid this scenario.
+  - Add the following to your `~/.inputrc` file to remap two escapes to a no operation. [~/.inputrc](https://www.gnu.org/software/bash/manual/html_node/Readline-Init-File.html) is the readline init file that is used by bash to handle custom key bindings. 
+    ```sh
+    "\e\e": ""
+    ```
