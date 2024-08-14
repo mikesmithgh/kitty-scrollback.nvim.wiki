@@ -10,6 +10,7 @@
     - [auto-save.nvim](#auto-savenvim)
     - [auto-session](#auto-session)
     - [barbar.nvim](#barbarnvim)
+    - [image.nvim](#imagenvim)
   - [Recommended Configurations for shells](#recommended-configurations-for-shells)
     - [Bash](#bash)
 
@@ -78,6 +79,26 @@ require('barbar').setup({
   auto_hide = vim.env.KITTY_SCROLLBACK_NVIM == 'true' and 1 or -1,
 })
 ```
+
+### [image.nvim](https://github.com/3rd/image.nvim)
+
+Disable image.nvim when kitty-scrollback.nvim is active.
+
+```lua
+if vim.env.KITTY_SCROLLBACK_NVIM ~= 'true' then
+  require('image').setup()
+end
+```
+
+Alternatively, if you are using lazy.nvim, then  you can use the `cond` option.
+```lua
+{
+  '3rd/image.nvim',
+  cond = vim.env.KITTY_SCROLLBACK_NVIM ~= 'true',
+  ...
+}
+```
+If you prefer to have image.nvim enabled, see [#261](https://github.com/mikesmithgh/kitty-scrollback.nvim/issues/261) for additional troubleshooting steps.
 
 ## Recommended Configurations for shells
 
