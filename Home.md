@@ -91,6 +91,16 @@ if vim.env.KITTY_SCROLLBACK_NVIM ~= 'true' then
 end
 ```
 
+Alternatively, if you are using lazy.nvim, then  you can use the `cond` option.
+```lua
+{
+  '3rd/image.nvim',
+  cond = vim.env.KITTY_SCROLLBACK_NVIM ~= 'true',
+  ...
+}
+```
+If you prefer to have image.nvim enabled, see [#261](https://github.com/mikesmithgh/kitty-scrollback.nvim/issues/261) for additional troubleshooting steps.
+
 ### [neovim-session-manager](https://github.com/Shatur/neovim-session-manager)
 
 Disable neovim-session-manager when kitty-scrollback.nvim is active.
@@ -101,16 +111,6 @@ require('session_manager').setup({
   autoload_mode = vim.env.KITTY_SCROLLBACK_NVIM == 'true' and modes.Disabled or modes.LastSession,
 })
 ```
-
-Alternatively, if you are using lazy.nvim, then  you can use the `cond` option.
-```lua
-{
-  '3rd/image.nvim',
-  cond = vim.env.KITTY_SCROLLBACK_NVIM ~= 'true',
-  ...
-}
-```
-If you prefer to have image.nvim enabled, see [#261](https://github.com/mikesmithgh/kitty-scrollback.nvim/issues/261) for additional troubleshooting steps.
 
 ## Recommended Configurations for shells
 
