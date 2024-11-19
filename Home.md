@@ -11,6 +11,7 @@
     - [auto-session](#auto-session)
     - [barbar.nvim](#barbarnvim)
     - [image.nvim](#imagenvim)
+    - [neovim-session-manager](#neovim-session-manager)
   - [Recommended Configurations for shells](#recommended-configurations-for-shells)
     - [Bash](#bash)
 
@@ -88,6 +89,17 @@ Disable image.nvim when kitty-scrollback.nvim is active.
 if vim.env.KITTY_SCROLLBACK_NVIM ~= 'true' then
   require('image').setup()
 end
+```
+
+### [neovim-session-manager](https://github.com/Shatur/neovim-session-manager)
+
+Disable neovim-session-manager when kitty-scrollback.nvim is active.
+
+```lua
+local modes = require('session_manager.config').AutoloadMode
+require('session_manager').setup({
+  autoload_mode = vim.env.KITTY_SCROLLBACK_NVIM == 'true' and modes.Disabled or modes.LastSession,
+})
 ```
 
 Alternatively, if you are using lazy.nvim, then  you can use the `cond` option.
