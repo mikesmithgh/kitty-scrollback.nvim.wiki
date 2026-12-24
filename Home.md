@@ -3,7 +3,6 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Advanced Configuration](#advanced-configuration)
-  - [Examples](#examples)
   - [Useful Configurations](#useful-configurations)
     - [Find text in scrollback buffer / start in backward search](#find-text-in-scrollback-buffer--start-in-backward-search)
   - [Recommended Configurations for other plugins](#recommended-configurations-for-other-plugins)
@@ -18,10 +17,6 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Advanced Configuration
-
-## Examples
-
-See [Advanced Configuration Examples](Advanced-Configuration-Examples) for detailed demos of configuration options.
 
 ## Useful Configurations
 
